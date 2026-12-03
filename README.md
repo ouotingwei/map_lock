@@ -6,7 +6,7 @@ Map Lock localises a GoPro 360 video in a LiDAR HD map, frame by frame. The outp
 
 ## Demo
 
-[![Map Lock demo](https://img.youtube.com/vi/3fzix1JabgU/maxresdefault.jpg)](https://www.youtube.com/watch?v=3fzix1JabgU&t=74s)
+[![Map Lock demo]([https://img.youtube.com/vi/3fzix1JabgU/maxresdefault.jpg)](https://www.youtube.com/watch?v=3fzix1JabgU&t=74s](https://youtu.be/Zgb7WhrxH7A))
 
 ## Pipeline
 
